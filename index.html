@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>建筑模型查看器</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="header">
+      <h1>建筑模型查看器</h1>
+      <div class="controls">
+        <label class="file-upload-btn">
+          <input type="file" id="fileInput" accept=".ifc" />
+          加载 IFC 文件
+        </label>
+        <button id="sectionBtn">剖切</button>
+        <button id="resetBtn">重置视图</button>
+      </div>
+    </header>
+    
+    <div class="main-content">
+      <div id="viewer-container" class="viewer-container"></div>
+      
+      <aside id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+          <h2>构件属性</h2>
+          <button id="closeSidebar" class="close-btn">&times;</button>
+        </div>
+        <div id="properties-content" class="properties-content">
+          <p class="empty-message">点击模型中的构件查看属性</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+  
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

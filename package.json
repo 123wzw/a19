@@ -1,0 +1,23 @@
+{
+  "name": "building-model-viewer",
+  "version": "1.0.0",
+  "description": "建筑模型查看器 - 支持 IFC 文件加载、Xeokit 渲染、属性查看和视锥体剔除",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.160.0",
+    "web-ifc-three": "^0.0.126",
+    "web-ifc": "^0.0.51",
+    "@xeokit/xeokit-sdk": "^2.5.1"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "keywords": ["ifc", "threejs", "xeokit", "building-model", "bim"],
+  "author": "",
+  "license": "MIT"
+}
